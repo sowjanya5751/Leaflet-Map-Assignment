@@ -1,0 +1,30 @@
+---
+title: "Leaflet Map using R Markdown"
+author: "Sowjanya R"
+date: "`r Sys.Date()`"
+output:
+  pdf_document: default
+  html_document:
+    self_contained: no
+---
+
+## Leaflet Map Example
+
+This document demonstrates an interactive Leaflet map created using **R Markdown**.
+
+```{r setup, message=FALSE}
+if (!require(leaflet)) {
+  install.packages("leaflet", repos = "https://cloud.r-project.org")
+  library(leaflet)
+}
+```
+
+```{r leaflet-map}
+leaflet(data = NULL) %>%
+  addTiles() %>%
+  addMarkers(
+    lng = 77.5946,
+    lat = 12.9716,
+    popup = "Bangalore, India"
+  )
+```

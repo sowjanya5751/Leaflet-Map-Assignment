@@ -1,0 +1,24 @@
+---
+title: "Sandbox Output Test"
+author: "Sowjanya R"
+date: "Januray 07, 2026"
+output:
+  pdf_document: default
+  html_document: default
+---
+
+## Can you see this text?
+
+This text MUST appear in HTML.
+
+```{r, echo=FALSE}
+cat("Hello! If you see this line, HTML rendering works.\n")
+x <- c(1, 2, 3, 4, 5)
+y <- c(2, 4, 6, 8, 10)
+
+plot(x, y,
+type = "b",
+col = "blue",
+main = "Visible Plot in HTML",
+xlab = "X",
+ylab = "Y")
